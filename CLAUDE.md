@@ -15,7 +15,10 @@ HTML/CSS/JS estático, sin framework ni build step. Elegido sobre Next.js porque
 - Secrets only in `.env` (every `.env*` gitignored; `.env.template` holds placeholders only). Nota: un sitio estático sin backend probablemente no necesite secretos en absoluto (salvo, p.ej., una API key de un servicio de formulario de contacto).
 
 ## How to run
-Nada que instalar. Abrir `index.html` directamente o servir la carpeta con cualquier servidor estático simple durante el desarrollo.
+Nada que instalar. El sitio vive en `docs/` (así lo requiere GitHub Pages para servir desde una subcarpeta). Abrir `docs/index.html` directamente, o para desarrollo local: `cd docs && python3 -m http.server 8743` y abrir `http://localhost:8743`.
+
+## Publicación
+Publicado con GitHub Pages desde el repo `jcansecov/gvcweb-site` (repo público desde 2026-12-02 — ver Decisions log en PROJECT_STATE.md), rama `main`, carpeta `/docs`. Dominio personalizado vía `docs/CNAME` (`gvcweb.mx`) + registros DNS en GoDaddy apuntando a GitHub Pages.
 
 ## Do NOT
 - No reintroducir un framework con build step sin que el alcance del sitio lo justifique.
