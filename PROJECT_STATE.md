@@ -31,7 +31,7 @@ Sitio nuevo construido en `site/` (HTML/CSS/JS estático, sin framework): 3 pág
 - Ninguno abierto en el sitio nuevo a la fecha (los bugs encontrados durante las pruebas de esta sesión ya se corrigieron — ver "Done").
 
 ## Security gates
-- `.env*` ignored: ☑ (en `.gitignore`, aunque este proyecto no tiene secretos todavía) · private remote: ☑ (https://github.com/jcansecov/gvcweb-site, privado) · first commit reviewed (staged list + secret sweep): ☑ (commit `58952b4`, 2026-12-02)
+- `.env*` ignored: ☑ (en `.gitignore`, aunque este proyecto no tiene secretos todavía) · private remote: ☑ (git@github.com:jcansecov/gvcweb-site.git, privado, push/pull por SSH sin tokens desde 2026-12-02) · first commit reviewed (staged list + secret sweep): ☑ (commit `58952b4`, 2026-12-02)
 
 ## Decisions log
 - 2026-12-02: Elegido HTML/CSS/JS estático sobre mantener Next.js porque el sitio actual en Next.js presenta errores de hydration de React (#425/#423) en todas las páginas revisadas, y el sitio es esencialmente contenido fijo (no necesita SSR/CSR de React). No cambiar a un framework con build salvo que se agregue funcionalidad dinámica real (blog, panel de cliente, lógica de servidor).
