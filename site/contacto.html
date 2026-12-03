@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="es-MX">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Contacto | GVCWEB</title>
+<meta name="description" content="Contacta a GVCWEB para soluciones de TI gestionada, ciberseguridad, videovigilancia y cumplimiento normativo. Respuesta en menos de 2 horas.">
+<link rel="icon" href="assets/img/logo-gvcweb.png">
+<link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container">
+    <a class="brand" href="index.html" aria-label="GVCWEB — Inicio">
+      <img src="assets/img/logo-gvcweb.png" alt="GVCWEB">
+    </a>
+
+    <nav class="nav-desktop" aria-label="Principal">
+      <ul>
+        <li><a href="index.html">Inicio</a></li>
+        <li><a href="index.html#servicios">Servicios</a></li>
+        <li><a href="sobre-nosotros.html">Sobre Nosotros</a></li>
+        <li><a href="contacto.html" aria-current="page">Contacto</a></li>
+      </ul>
+    </nav>
+
+    <div class="nav-cta">
+      <a class="btn btn-primary" href="contacto.html">Escríbenos</a>
+      <button class="menu-toggle" data-menu-toggle aria-label="Abrir menú" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<nav class="nav-mobile" data-mobile-nav aria-label="Principal (móvil)">
+  <ul>
+    <li><a href="index.html">Inicio</a></li>
+    <li><a href="index.html#servicios">Servicios</a></li>
+    <li><a href="sobre-nosotros.html">Sobre Nosotros</a></li>
+    <li><a href="contacto.html">Contacto</a></li>
+  </ul>
+  <a class="btn btn-primary" href="contacto.html">Escríbenos</a>
+</nav>
+
+<main>
+
+  <section class="page-hero">
+    <div class="container">
+      <span class="eyebrow">Hablemos</span>
+      <h1>Podemos ayudarte a conectar tecnología, ciberseguridad y cumplimiento normativo</h1>
+      <p>Ya sea que busques más información sobre TI gestionada, ciberseguridad, desarrollo web o marketing digital, tenemos las respuestas que necesitas.</p>
+    </div>
+  </section>
+
+  <section>
+    <div class="container">
+      <div class="split" style="grid-template-columns: 0.85fr 1.15fr; align-items:start;">
+
+        <div class="contact-info">
+          <div class="info-item">
+            <div class="icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16v16H4V4z"/><path d="M22 6l-10 7L2 6"/></svg>
+            </div>
+            <div>
+              <h4>Correo electrónico</h4>
+              <p><a href="mailto:info@gvcweb.com">info@gvcweb.com</a></p>
+            </div>
+          </div>
+
+          <div class="info-item">
+            <div class="icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg>
+            </div>
+            <div>
+              <h4>Horario de respuesta</h4>
+              <p>Respondemos los correos en un máximo de 2 horas, las 24 horas del día, los 7 días de la semana.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="form-card">
+          <h2 style="margin:0 0 8px;font-size:1.3rem;font-weight:800;">Solicita información por correo</h2>
+          <p style="color:var(--ink-soft);margin:0 0 28px;">Completa el formulario: se abrirá tu programa de correo con el mensaje ya redactado, listo para enviar a info@gvcweb.com.</p>
+
+          <form id="contact-form" action="mailto:info@gvcweb.com" method="post" enctype="text/plain">
+            <div class="form-row">
+              <div class="field">
+                <label for="nombre">Nombre</label>
+                <input type="text" id="nombre" name="nombre" placeholder="Ingresa tu nombre" required>
+              </div>
+              <div class="field">
+                <label for="email">Correo electrónico</label>
+                <input type="email" id="email" name="email" placeholder="Ingresa tu correo electrónico" required>
+              </div>
+            </div>
+
+            <div class="field" style="margin-bottom:20px;">
+              <label for="servicio">Servicio de interés</label>
+              <select id="servicio" name="servicio" required>
+                <option value="">Selecciona un servicio</option>
+                <option value="ti-administrado">Servicios de IT Administrados</option>
+                <option value="ciberseguridad">Soluciones de Ciberseguridad</option>
+                <option value="videovigilancia">Videovigilancia CCTV</option>
+                <option value="sap-b1">SAP B1 Cloud</option>
+                <option value="cableado">Cableado Estructurado</option>
+                <option value="otro">Otro</option>
+              </select>
+            </div>
+
+            <div class="field" style="margin-bottom:24px;">
+              <label for="mensaje">Mensaje</label>
+              <textarea id="mensaje" name="mensaje" placeholder="Haz tu pregunta aquí" required></textarea>
+            </div>
+
+            <button type="submit" class="btn btn-primary" style="width:100%;justify-content:center;">Enviar por correo →</button>
+            <div class="form-note"><span class="dot"></span><span>Se abrirá tu correo. Si no te funciona, escríbenos directo a <a href="mailto:info@gvcweb.com">info@gvcweb.com</a>.</span></div>
+          </form>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <img src="assets/img/logo-gvcweb.png" alt="GVCWEB">
+        <p>Empresa mexicana fundada en 1992: integramos, comercializamos e innovamos en tecnología, ciberseguridad y soluciones en la nube.</p>
+      </div>
+      <div>
+        <h4>Servicios</h4>
+        <ul>
+          <li><a href="index.html#servicios">TI Administrados</a></li>
+          <li><a href="index.html#servicios">Ciberseguridad</a></li>
+          <li><a href="index.html#servicios">Videovigilancia</a></li>
+          <li><a href="index.html#servicios">SAP B1 Cloud</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Empresa</h4>
+        <ul>
+          <li><a href="sobre-nosotros.html">Sobre Nosotros</a></li>
+          <li><a href="contacto.html">Contacto</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Contacto</h4>
+        <ul>
+          <li><a href="mailto:info@gvcweb.com">info@gvcweb.com</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <span>© <span data-year>2026</span> GVCWEB. Todos los derechos reservados.</span>
+      <div class="social-row">
+        <a href="#" aria-label="Facebook" target="_blank" rel="noopener">f</a>
+        <a href="#" aria-label="LinkedIn" target="_blank" rel="noopener">in</a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<script src="js/main.js"></script>
+</body>
+</html>
